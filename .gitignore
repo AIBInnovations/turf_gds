@@ -2,8 +2,6 @@ node_modules/
 dist/
 .agents/
 .tmp-eraser-auth/
-.env
-.env.*
 !.env.example
 coverage/
 .mongodb-data/
@@ -14,3 +12,4 @@ coverage/
 # Written by scripts/seed.mjs — contains live API key pairs and demo passwords.
 CREDENTIALS.md
 .gitignore
+config.bat
